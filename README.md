@@ -1,4 +1,3 @@
-
 # Developer Ecosystem Portfolio
 
 ## About Me
@@ -34,5 +33,4 @@ A beginner developer portfolio demonstrating my technical knowledge, projects an
 ## Contact
 
 - GitHub: https://github.com/ginniyadav
-- LinkedIn:https://www.linkedin.com/in/garima-yadav-894528436
-
+- LinkedIn: https://www.linkedin.com/in/garima-yadav-894528436
