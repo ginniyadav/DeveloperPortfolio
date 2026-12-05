@@ -1,0 +1,92 @@
+
+
+    Directory: C:\Users\Garima Yadav
+
+
+Mode                 LastWriteTime         Length Name                                                                                    
+----                 -------------         ------ ----                                                                                    
+d-----        04-12-2026     05:48                .arduinoIDE                                                                             
+d-----        03-12-2026     19:36                .copilot                                                                                
+d-----        03-12-2026     19:35                .vscode                                                                                 
+d-----        01-12-2026     15:03                .vscode-shared                                                                          
+d--h--        01-12-2026     07:25                AppData                                                                                 
+d--hsl        01-12-2026     07:25                Application Data                                                                        
+d-r---        01-12-2026     07:26                Contacts                                                                                
+d--hsl        01-12-2026     07:25                Cookies                                                                                 
+d-r---        04-12-2026     05:39                Desktop                                                                                 
+d-r---        04-12-2026     05:40                Documents                                                                               
+d-r---        04-12-2026     05:37                Downloads                                                                               
+d-r---        01-12-2026     07:26                Favorites                                                                               
+d--hs-        03-12-2026     19:25                IntelGraphicsProfiles                                                                   
+d-r---        01-12-2026     07:26                Links                                                                                   
+d--hsl        01-12-2026     07:25                Local Settings                                                                          
+d-r---        01-12-2026     07:26                Music                                                                                   
+d--hsl        01-12-2026     07:25                My Documents                                                                            
+d--hsl        01-12-2026     07:25                NetHood                                                                                 
+d-r---        01-12-2026     07:28                OneDrive                                                                                
+d-r---        03-12-2026     20:20                Pictures                                                                                
+d--hsl        01-12-2026     07:25                PrintHood                                                                               
+d--hsl        01-12-2026     07:25                Recent                                                                                  
+d-r---        01-12-2026     07:26                Saved Games                                                                             
+d-r---        01-12-2026     18:59                Searches                                                                                
+d--hsl        01-12-2026     07:25                SendTo                                                                                  
+d--hsl        01-12-2026     07:25                Start Menu                                                                              
+d--hsl        01-12-2026     07:25                Templates                                                                               
+d-r---        03-12-2026     13:41                Videos                                                                                  
+-a----        03-12-2026     20:12             59 .gitconfig                                                                              
+-a----        03-12-2026     21:36             26 .lesshst                                                                                
+-a-h--        03-12-2026     19:23        5767168 NTUSER.DAT                                                                              
+-a-hs-        01-12-2026     07:25         851968 ntuser.dat.LOG1                                                                         
+-a-hs-        01-12-2026     07:25        1507328 ntuser.dat.LOG2                                                                         
+-a-hs-        01-12-2026     07:26          65536 NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TM.blf                                 
+-a-hs-        01-12-2026     07:25         524288 NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TMContainer00000000000000000001.regtran
+                                                  s-ms                                                                                    
+-a-hs-        01-12-2026     07:25         524288 NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TMContainer00000000000000000002.regtran
+                                                  s-ms                                                                                    
+---hs-        01-12-2026     07:25             20 ntuser.ini                                                                              
+
+
+
+--- Running Processes ---
+
+Handles NPM(K)  PM(K)  WS(K) CPU(s)    Id SI ProcessName         
+------- ------  -----  ----- ------    -- -- -----------         
+    184     11   4480   6356         7316  0 AggregatorHost      
+    494     18   5640  13364         3192  0 AppHelperCap        
+    353     20   6512  30852   0.98  2012  1 ApplicationFrameHost
+    546     18  36708  28972 260.39 20760  0 audiodg             
+    165     14   8032  15848   0.77  4024  1 chrome              
+    296     25  51452  83780   5.92  4156  1 chrome              
+    411     53 441304 470088 391.23  5976  1 chrome              
+    373     40 117888 153644  15.47  7344  1 chrome              
+    214     18  17352  27336   0.17 10140  1 chrome              
+   1919     75 172836 250528 298.89 11068  1 chrome              
+
+
+
+--- Disk Space ---
+
+Name        Used        Free
+----        ----        ----
+C    75890434048 80739610624
+D    15817965568 82954743808
+
+
+
+--- Disk Space ---
+
+Name        Used        Free
+----        ----        ----
+C    76991500288 79638544384
+D    15817965568 82954743808
+
+
+
+--- Memory Information ---
+
+Total RAM (GB) Free RAM (GB)
+-------------- -------------
+         15.81          8.68
+
+
+
