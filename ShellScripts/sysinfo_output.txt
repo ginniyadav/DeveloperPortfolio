@@ -1,0 +1,22 @@
+==================================
+ K.R. Mangalam University
+ System Information Report
+ Name: Garima Yadav
+ Course: B.Tech CSE
+ Date: Wed Dec  9 09:15:10 IST 2026
+==================================
+
+CPU Information:
+model name	: Intel(R) Core(TM) i5-8365U CPU @ 1.60GHz
+
+CPU Cores:
+8
+
+RAM Information:
+ShellScripts/sysinfo.sh: line 23: free: command not found
+
+Top 3 CPU Processes:
+ps: unknown option -- sort=-%cpu
+Try `ps --help' for more information.
+
+Report generated successfully.
